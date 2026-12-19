@@ -27,7 +27,7 @@ I am one of the two members of **[DigitalFreedom Global LLC](https://digitalfree
 
 ---
 
-## Live in the App Store
+## Live in the App Store and Play Store
 
 ### Sommelio — Wine Scanner & AI
 Photograph a wine bottle and get a verdict matched to your taste profile — it trains itself from every confirmed match. Quarkus microservice mesh, OpenAI Vision label reading, taste-vector matching. Flutter app, iOS & Android.
@@ -45,11 +45,26 @@ AI-generated word puzzle game. Every hour the backend creates new puzzles — GP
 Native macOS app for Civo Cloud — full CRUD, Kubernetes deep integration (live metrics, pods, logs), S3 file browser, firewall management, 8 languages. Swift 6, SwiftUI, zero dependencies.
 <a href="https://civo-cloud-manager.app" target="_blank" rel="noopener noreferrer">civo-cloud-manager.app</a> · <a href="https://apps.apple.com/app/id6760776010" target="_blank" rel="noopener noreferrer">App Store</a> · <a href="https://github.com/marcelrgberger/civo-cloud-manager" target="_blank" rel="noopener noreferrer">Source</a>
 
+### Seaworthy: Boat Maintenance
+iOS maintenance log for boat owners with on-device AI: engine hours, service intervals and repairs for every boat in one place. Swift, SwiftUI.
+<a href="https://apps.apple.com/app/id6787467790" target="_blank" rel="noopener noreferrer">App Store</a>
+
+### MacBusinessSuite: CRM & Quotes
+Projects, CRM, time tracking, quotes and invoices in one native Mac app for freelancers and small companies. Your data stays on your Mac, no account. 15 languages, several currencies and several companies in one app. macOS 15 or later.
+<a href="https://apps.apple.com/app/id6811965500" target="_blank" rel="noopener noreferrer">Mac App Store</a>
+
+---
+
+## In App Review
+
+### Walletini
+Turn any QR code or barcode into an Apple Wallet pass, with the original PDF, photo or scan one tap away. No account, no ads, no tracking. Submitted to Apple for review, beta via TestFlight.
+<a href="https://walletini.app" target="_blank" rel="noopener noreferrer">walletini.app</a>
+
 ---
 
 ## In development
 
-- **Seaworthy** *(TestFlight beta)* — iOS maintenance log for boat owners with on-device AI
 - **Bucketeer** — native macOS object-storage browser for 9+ providers (S3, R2, B2, Wasabi, …) with Finder mount and cross-provider sync
 - **PaperlessIQ** — AI-native document management for iOS with on-device classification
 - **Pourenzo** — AI bartender: photograph the spirits you own, get cocktails you can actually make
